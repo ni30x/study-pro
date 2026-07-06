@@ -1,0 +1,2 @@
+Place your lightpillar_000.png to lightpillar_100.png image sequence files inside this folder.
+The app is configured to play this image sequence at 11.11 FPS (and customizable via speed adjustments).

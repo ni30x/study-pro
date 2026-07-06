@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "310945877276",
+    "project_id": "pro-study-nix",
+    "storage_bucket": "pro-study-nix.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:310945877276:android:9a7b40d0990d86b05a7ed9",
+        "android_client_info": {
+          "package_name": "com.studypro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "310945877276-8600vqr6cdl26ejsrtg0dakdsbjkgrcf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.studypro",
+            "certificate_hash": "3fc51b52e23266ec994375335f815a1fa7a90aed"
+          }
+        },
+        {
+          "client_id": "310945877276-pq1nasd9ivmaaei74fnbhjs8no46aa7u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_pv4eKTkutvglsTgOhJAQ7F1Y-np2yuU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "310945877276-pq1nasd9ivmaaei74fnbhjs8no46aa7u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

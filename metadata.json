@@ -1,0 +1,8 @@
+{
+  "name": "Study Prep Tracker",
+  "description": "An honest, highly customizable academic syllabus preparation tracking tool with dynamic capsule navigation, accountability logging, nested syllabus modules, and streak indicators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

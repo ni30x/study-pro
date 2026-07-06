@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.NoActionBar">
+        <!-- Prevent startup white/default flashing on older versions -->
+        <item name="android:windowBackground">@color/background_dark</item>
+        <!-- Specify the immersive dark background for modern Splash Screen (Android 12+) -->
+        <item name="android:windowSplashScreenBackground" tools:targetApi="s">@color/background_dark</item>
+        <!-- Use a transparent resource for the Splash Animated Icon to prevent any other logo from flashing first -->
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="s">@android:color/transparent</item>
+    </style>
+</resources>

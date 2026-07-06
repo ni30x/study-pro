@@ -1,0 +1,21 @@
+{
+  "showNavHome": true,
+  "showNavSyllabus": true,
+  "showNavPresets": true,
+  "showNavProfile": true,
+  "showRevisionSection": true,
+  "showRevisionButtons": true,
+  "showSyllabusMasteryCard": true,
+  "showTopicsAnalyticsCard": true,
+  "showAddSubjectButton": true,
+  "showAddChapterButton": true,
+  "showAddTopicButton": true,
+  "showImportSyllabusButton": true,
+  "showDeleteSubjectButton": true,
+  "showDeleteChapterButton": true,
+  "showDeleteTopicButton": true,
+  "showTopicDoneCheckbox": true,
+  "showTopicStatusToggle": true,
+  "showAllTasksButton": true,
+  "showCustomBackground": true
+}
